@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phase 4 – RuggedBoard Embedded Linux Applications (60 Hours) &mdash; Linux Internals &amp; RuggedBoard Embedded Linux Applications 1.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=19f00094" />
+
+  
+  <!--[if lt IE 9]>
+    <script src="_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script src="_static/jquery.js?v=5d32c60e"></script>
+        <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+        <script src="_static/documentation_options.js?v=f2a433a1"></script>
+        <script src="_static/doctools.js?v=9a2dae69"></script>
+        <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="prev" title="Phase 3 – IPC, Networking &amp; Protocols (26 Hours)" href="phase3_ipc_networking_protocols.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            Linux Internals & RuggedBoard Embedded Linux Applications
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Contents</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="phase1_linux_fundamentals.html">Phase 1 – Linux Fundamentals &amp; Shell (24 Hours)</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="phase1_linux_fundamentals.html#linux-intro-installation-6-hrs">1.1 Linux Intro &amp; Installation – 6 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase1_linux_fundamentals.html#linux-shell-commands-8-hrs">1.2 Linux Shell Commands – 8 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase1_linux_fundamentals.html#shell-scripting-10-hrs">1.3 Shell Scripting – 10 hrs</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="phase2_c_and_system_programming.html">Phase 2 – C Programming &amp; System Programming in Linux (40 Hours)</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="phase2_c_and_system_programming.html#c-programming-in-linux-8-hrs">2.1 C Programming in Linux – 8 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase2_c_and_system_programming.html#makefiles-6-hrs">2.2 Makefiles – 6 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase2_c_and_system_programming.html#file-operations-6-hrs">2.3 File Operations – 6 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase2_c_and_system_programming.html#process-management-6-hrs">2.4 Process Management – 6 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase2_c_and_system_programming.html#signals-4-hrs">2.5 Signals – 4 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase2_c_and_system_programming.html#scheduler-memory-management-6-hrs">2.6 Scheduler &amp; Memory Management – 6 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase2_c_and_system_programming.html#multithreading-4-hrs">2.7 Multithreading – 4 hrs</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="phase3_ipc_networking_protocols.html">Phase 3 – IPC, Networking &amp; Protocols (26 Hours)</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="phase3_ipc_networking_protocols.html#ipc-mechanisms-10-hrs">3.1 IPC Mechanisms – 10 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase3_ipc_networking_protocols.html#network-programming-10-hrs">3.2 Network Programming – 10 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase3_ipc_networking_protocols.html#modbus-protocol-basics-6-hrs">3.3 Modbus Protocol Basics – 6 hrs</a></li>
+</ul>
+</li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Phase 4 – RuggedBoard Embedded Linux Applications (60 Hours)</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#rb-setup-toolchain-4-hrs">4.1 RB Setup &amp; Toolchain – 4 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#gpio-programming-4-hrs">4.2 GPIO Programming – 4 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#gpio-peripherals-6-hrs">4.3 GPIO Peripherals – 6 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#uart-programming-6-hrs">4.4 UART Programming – 6 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#pwm-programming-4-hrs">4.5 PWM Programming – 4 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#adc-programming-6-hrs">4.6 ADC Programming – 6 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#i2c-programming-6-hrs">4.7 I²C Programming – 6 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#iot-with-uart-wi-fi-mqtt-6-hrs">4.8 IoT with UART/Wi-Fi (MQTT) – 6 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#smart-greenhouse-project-8-hrs">4.9 Smart Greenhouse Project – 8 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#modbus-on-rb-6-hrs">4.10 Modbus on RB – 6 hrs</a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Linux Internals & RuggedBoard Embedded Linux Applications</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content style-external-links">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Phase 4 – RuggedBoard Embedded Linux Applications (60 Hours)</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/phase4_ruggedboard_apps.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="phase-4-ruggedboard-embedded-linux-applications-60-hours">
+<h1>Phase 4 – RuggedBoard Embedded Linux Applications (60 Hours)<a class="headerlink" href="#phase-4-ruggedboard-embedded-linux-applications-60-hours" title="Link to this heading"></a></h1>
+<section id="rb-setup-toolchain-4-hrs">
+<h2>4.1 RB Setup &amp; Toolchain – 4 hrs<a class="headerlink" href="#rb-setup-toolchain-4-hrs" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p>Cross-compile hello world for ARM.</p></li>
+<li><p>Transfer binary via <code class="docutils literal notranslate"><span class="pre">scp</span></code> &amp; run on RB.</p></li>
+</ul>
+</section>
+<section id="gpio-programming-4-hrs">
+<h2>4.2 GPIO Programming – 4 hrs<a class="headerlink" href="#gpio-programming-4-hrs" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p>Sysfs LED blink in C &amp; Python.</p></li>
+<li><p>Switch input with debounce.</p></li>
+</ul>
+</section>
+<section id="gpio-peripherals-6-hrs">
+<h2>4.3 GPIO Peripherals – 6 hrs<a class="headerlink" href="#gpio-peripherals-6-hrs" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p>Keypad scanning.</p></li>
+<li><p>LCD.</p></li>
+<li><p>7-segment display.</p></li>
+<li><p>IR &amp; ultrasonic sensor.</p></li>
+</ul>
+</section>
+<section id="uart-programming-6-hrs">
+<h2>4.4 UART Programming – 6 hrs<a class="headerlink" href="#uart-programming-6-hrs" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p>Board-to-board UART data transfer.</p></li>
+<li><p>EM-18 RFID, GPS, GSM.</p></li>
+</ul>
+</section>
+<section id="pwm-programming-4-hrs">
+<h2>4.5 PWM Programming – 4 hrs<a class="headerlink" href="#pwm-programming-4-hrs" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p>Control SG90 servo motor.</p></li>
+<li><p>LED brightness control by varying Duty Cycle.</p></li>
+</ul>
+</section>
+<section id="adc-programming-6-hrs">
+<h2>4.6 ADC Programming – 6 hrs<a class="headerlink" href="#adc-programming-6-hrs" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p>LM35 temp sensor, LDR, soil sensor.</p></li>
+<li><p>LED brightness control using POT.</p></li>
+<li><p><strong>IoT:</strong> Send ADC value to cloud via MQTT.</p></li>
+</ul>
+</section>
+<section id="i2c-programming-6-hrs">
+<h2>4.7 I²C Programming – 6 hrs<a class="headerlink" href="#i2c-programming-6-hrs" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p>LCD-I²C.</p></li>
+<li><p>DS1307 RTC.</p></li>
+</ul>
+</section>
+<section id="iot-with-uart-wi-fi-mqtt-6-hrs">
+<h2>4.8 IoT with UART/Wi-Fi (MQTT) – 6 hrs<a class="headerlink" href="#iot-with-uart-wi-fi-mqtt-6-hrs" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p>WE10 Wi-Fi module.</p></li>
+<li><p>Sending data to cloud with MQTT.</p></li>
+</ul>
+</section>
+<section id="smart-greenhouse-project-8-hrs">
+<h2>4.9 Smart Greenhouse Project – 8 hrs<a class="headerlink" href="#smart-greenhouse-project-8-hrs" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p>Read temp/humidity from SHT25.</p></li>
+<li><p>Compare with threshold → control relay.</p></li>
+<li><p><strong>IoT version:</strong> Push to cloud, receive control signals.</p></li>
+</ul>
+</section>
+<section id="modbus-on-rb-6-hrs">
+<h2>4.10 Modbus on RB – 6 hrs<a class="headerlink" href="#modbus-on-rb-6-hrs" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p>Control Modbus RTU relay.</p></li>
+<li><p>Read energy meter RS-485 &amp; display on LCD.</p></li>
+<li><p><strong>IoT:</strong> Send data to cloud via MQTT.</p></li>
+</ul>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="phase3_ipc_networking_protocols.html" class="btn btn-neutral float-left" title="Phase 3 – IPC, Networking &amp; Protocols (26 Hours)" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright .</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

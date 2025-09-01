@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phase 1 – Linux Fundamentals &amp; Shell (24 Hours) &mdash; Linux Internals &amp; RuggedBoard Embedded Linux Applications 1.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=19f00094" />
+
+  
+  <!--[if lt IE 9]>
+    <script src="_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script src="_static/jquery.js?v=5d32c60e"></script>
+        <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+        <script src="_static/documentation_options.js?v=f2a433a1"></script>
+        <script src="_static/doctools.js?v=9a2dae69"></script>
+        <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Phase 2 – C Programming &amp; System Programming in Linux (40 Hours)" href="phase2_c_and_system_programming.html" />
+    <link rel="prev" title="Linux Internals &amp; RuggedBoard Embedded Linux Applications" href="index.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            Linux Internals & RuggedBoard Embedded Linux Applications
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Contents</span></p>
+<ul class="current">
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Phase 1 – Linux Fundamentals &amp; Shell (24 Hours)</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#linux-intro-installation-6-hrs">1.1 Linux Intro &amp; Installation – 6 hrs</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#what-is-linux">What is Linux?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#gnu-license">GNU License</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#kernel-subsystems">Kernel &amp; Subsystems</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#installation-methods">Installation Methods</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#package-management-updates">Package Management &amp; Updates</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#hands-on-install-ubuntu-in-virtualbox">Hands-On: Install Ubuntu in VirtualBox</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#hands-on-explore-proc-and-sys">Hands-On: Explore /proc and /sys</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#hands-on-update-system-install-tools">Hands-On: Update system &amp; install tools</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#linux-shell-commands-8-hrs">1.2 Linux Shell Commands – 8 hrs</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#basic-directory-file-system-and-misc-commands">Basic, Directory, File, System, and Misc Commands</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#permissions-redirection-piping-command-chaining">Permissions, Redirection, Piping, Command Chaining</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#hands-on-create-delete-manage-files-and-directories">Hands-On: Create/Delete/Manage Files and Directories</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#hands-on-change-permissions-with-chmod-chown">Hands-On: Change Permissions with chmod/chown</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#hands-on-use-grep-find-wc-cut-awk-sed">Hands-On: Use grep, find, wc, cut, awk, sed</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#shell-scripting-10-hrs">1.3 Shell Scripting – 10 hrs</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#variables-operators-arguments">Variables, Operators, Arguments</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#conditionals-loops-functions">Conditionals, Loops, Functions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="phase2_c_and_system_programming.html">Phase 2 – C Programming &amp; System Programming in Linux (40 Hours)</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="phase2_c_and_system_programming.html#c-programming-in-linux-8-hrs">2.1 C Programming in Linux – 8 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase2_c_and_system_programming.html#makefiles-6-hrs">2.2 Makefiles – 6 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase2_c_and_system_programming.html#file-operations-6-hrs">2.3 File Operations – 6 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase2_c_and_system_programming.html#process-management-6-hrs">2.4 Process Management – 6 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase2_c_and_system_programming.html#signals-4-hrs">2.5 Signals – 4 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase2_c_and_system_programming.html#scheduler-memory-management-6-hrs">2.6 Scheduler &amp; Memory Management – 6 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase2_c_and_system_programming.html#multithreading-4-hrs">2.7 Multithreading – 4 hrs</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="phase3_ipc_networking_protocols.html">Phase 3 – IPC, Networking &amp; Protocols (26 Hours)</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="phase3_ipc_networking_protocols.html#ipc-mechanisms-10-hrs">3.1 IPC Mechanisms – 10 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase3_ipc_networking_protocols.html#network-programming-10-hrs">3.2 Network Programming – 10 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase3_ipc_networking_protocols.html#modbus-protocol-basics-6-hrs">3.3 Modbus Protocol Basics – 6 hrs</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="phase4_ruggedboard_apps.html">Phase 4 – RuggedBoard Embedded Linux Applications (60 Hours)</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="phase4_ruggedboard_apps.html#rb-setup-toolchain-4-hrs">4.1 RB Setup &amp; Toolchain – 4 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase4_ruggedboard_apps.html#gpio-programming-4-hrs">4.2 GPIO Programming – 4 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase4_ruggedboard_apps.html#gpio-peripherals-6-hrs">4.3 GPIO Peripherals – 6 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase4_ruggedboard_apps.html#uart-programming-6-hrs">4.4 UART Programming – 6 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase4_ruggedboard_apps.html#pwm-programming-4-hrs">4.5 PWM Programming – 4 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase4_ruggedboard_apps.html#adc-programming-6-hrs">4.6 ADC Programming – 6 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase4_ruggedboard_apps.html#i2c-programming-6-hrs">4.7 I²C Programming – 6 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase4_ruggedboard_apps.html#iot-with-uart-wi-fi-mqtt-6-hrs">4.8 IoT with UART/Wi-Fi (MQTT) – 6 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase4_ruggedboard_apps.html#smart-greenhouse-project-8-hrs">4.9 Smart Greenhouse Project – 8 hrs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="phase4_ruggedboard_apps.html#modbus-on-rb-6-hrs">4.10 Modbus on RB – 6 hrs</a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Linux Internals & RuggedBoard Embedded Linux Applications</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content style-external-links">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Phase 1 – Linux Fundamentals &amp; Shell (24 Hours)</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/phase1_linux_fundamentals.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="phase-1-linux-fundamentals-shell-24-hours">
+<h1>Phase 1 – Linux Fundamentals &amp; Shell (24 Hours)<a class="headerlink" href="#phase-1-linux-fundamentals-shell-24-hours" title="Link to this heading"></a></h1>
+<section id="linux-intro-installation-6-hrs">
+<h2>1.1 Linux Intro &amp; Installation – 6 hrs<a class="headerlink" href="#linux-intro-installation-6-hrs" title="Link to this heading"></a></h2>
+<p><strong>Topics (click to expand):</strong></p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#what-is-linux"><span class="std std-ref">What is Linux?</span></a></p></li>
+<li><p><a class="reference internal" href="#gnu-license"><span class="std std-ref">GNU License</span></a></p></li>
+<li><p><a class="reference internal" href="#kernel-subsystems"><span class="std std-ref">Kernel &amp; Subsystems</span></a></p></li>
+<li><p><a class="reference internal" href="#installation-methods"><span class="std std-ref">Installation Methods</span></a></p></li>
+<li><p><a class="reference internal" href="#package-management"><span class="std std-ref">Package Management &amp; Updates</span></a></p></li>
+</ul>
+<p><strong>Hands-On (click to expand):</strong></p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#install-ubuntu"><span class="std std-ref">Hands-On: Install Ubuntu in VirtualBox</span></a></p></li>
+<li><p><a class="reference internal" href="#explore-proc-sys"><span class="std std-ref">Hands-On: Explore /proc and /sys</span></a></p></li>
+<li><p><a class="reference internal" href="#update-system"><span class="std std-ref">Hands-On: Update system &amp; install tools</span></a></p></li>
+</ul>
+<hr class="docutils" />
+<section id="what-is-linux">
+<span id="id1"></span><h3>What is Linux?<a class="headerlink" href="#what-is-linux" title="Link to this heading"></a></h3>
+<p>Linux is a free and open-source operating system kernel created by Linus Torvalds in 1991.
+It manages hardware resources (CPU, memory, devices) and provides system calls for applications.
+Linux is the core of distributions like Ubuntu, Fedora, Debian.</p>
+<hr class="docutils" />
+</section>
+<section id="gnu-license">
+<span id="id2"></span><h3>GNU License<a class="headerlink" href="#gnu-license" title="Link to this heading"></a></h3>
+<p>Linux and many of its tools are released under the GNU General Public License (GPL).
+It allows free use, modification, and redistribution, but requires derivative works to also be open-source.</p>
+<hr class="docutils" />
+</section>
+<section id="kernel-subsystems">
+<span id="id3"></span><h3>Kernel &amp; Subsystems<a class="headerlink" href="#kernel-subsystems" title="Link to this heading"></a></h3>
+<p>The Linux kernel includes:</p>
+<ul class="simple">
+<li><p>Process Management (scheduling, multitasking)</p></li>
+<li><p>Memory Management (RAM, swap, virtual memory)</p></li>
+<li><p>File Systems (ext4, FAT, NFS)</p></li>
+<li><p>Device Drivers (network cards, USB, storage)</p></li>
+<li><p>Networking Stack (TCP/IP, sockets)</p></li>
+</ul>
+<hr class="docutils" />
+</section>
+<section id="installation-methods">
+<span id="id4"></span><h3>Installation Methods<a class="headerlink" href="#installation-methods" title="Link to this heading"></a></h3>
+<ul class="simple">
+<li><p><strong>Dual Boot:</strong> Install Linux alongside Windows and choose at startup.</p></li>
+<li><p><strong>Virtual Machine (VM):</strong> Run Linux inside VirtualBox, VMware, or KVM.</p></li>
+<li><p><strong>WSL (Windows Subsystem for Linux):</strong> Run Linux userland inside Windows without full virtualization.</p></li>
+</ul>
+<hr class="docutils" />
+</section>
+<section id="package-management-updates">
+<span id="package-management"></span><h3>Package Management &amp; Updates<a class="headerlink" href="#package-management-updates" title="Link to this heading"></a></h3>
+<p>Each distribution has its package manager:</p>
+<ul class="simple">
+<li><p>Debian/Ubuntu → <code class="docutils literal notranslate"><span class="pre">apt</span></code></p></li>
+<li><p>Fedora/RedHat → <code class="docutils literal notranslate"><span class="pre">dnf</span></code> / <code class="docutils literal notranslate"><span class="pre">yum</span></code></p></li>
+<li><p>Arch Linux → <code class="docutils literal notranslate"><span class="pre">pacman</span></code></p></li>
+</ul>
+<p>Package managers make it easy to install, update, and remove software.</p>
+<hr class="docutils" />
+</section>
+<section id="hands-on-install-ubuntu-in-virtualbox">
+<span id="install-ubuntu"></span><h3>Hands-On: Install Ubuntu in VirtualBox<a class="headerlink" href="#hands-on-install-ubuntu-in-virtualbox" title="Link to this heading"></a></h3>
+<p>Steps:</p>
+<ol class="arabic simple">
+<li><p>Download the Ubuntu ISO.</p></li>
+<li><p>Create a new VM in VirtualBox and allocate CPU, RAM, and disk space.</p></li>
+<li><p>Boot from the ISO and install Ubuntu.</p></li>
+</ol>
+<hr class="docutils" />
+</section>
+<section id="hands-on-explore-proc-and-sys">
+<span id="explore-proc-sys"></span><h3>Hands-On: Explore /proc and /sys<a class="headerlink" href="#hands-on-explore-proc-and-sys" title="Link to this heading"></a></h3>
+<p>Check CPU info:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>cat<span class="w"> </span>/proc/cpuinfo
+</pre></div>
+</div>
+<p>Check memory info:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>cat<span class="w"> </span>/proc/meminfo
+</pre></div>
+</div>
+<p>Check devices:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>ls<span class="w"> </span>/sys/class
+</pre></div>
+</div>
+<hr class="docutils" />
+</section>
+<section id="hands-on-update-system-install-tools">
+<span id="update-system"></span><h3>Hands-On: Update system &amp; install tools<a class="headerlink" href="#hands-on-update-system-install-tools" title="Link to this heading"></a></h3>
+<p>Run the following commands:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>sudo<span class="w"> </span>apt<span class="w"> </span>update
+sudo<span class="w"> </span>apt<span class="w"> </span>upgrade<span class="w"> </span>-y
+sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>build-essential<span class="w"> </span>git<span class="w"> </span>vim<span class="w"> </span>-y
+</pre></div>
+</div>
+</section>
+</section>
+<section id="linux-shell-commands-8-hrs">
+<h2>1.2 Linux Shell Commands – 8 hrs<a class="headerlink" href="#linux-shell-commands-8-hrs" title="Link to this heading"></a></h2>
+<p><strong>Topics (click to expand):</strong></p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#basic-commands"><span class="std std-ref">Basic, Directory, File, System, and Misc Commands</span></a></p></li>
+<li><p><a class="reference internal" href="#permissions-commands"><span class="std std-ref">Permissions, Redirection, Piping, Command Chaining</span></a></p></li>
+</ul>
+<p><strong>Hands-On (click to expand):</strong></p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#file-dir-management"><span class="std std-ref">Hands-On: Create/Delete/Manage Files and Directories</span></a></p></li>
+<li><p><a class="reference internal" href="#change-permissions"><span class="std std-ref">Hands-On: Change Permissions with chmod/chown</span></a></p></li>
+<li><p><a class="reference internal" href="#text-tools"><span class="std std-ref">Hands-On: Use grep, find, wc, cut, awk, sed</span></a></p></li>
+</ul>
+<hr class="docutils" />
+<section id="basic-directory-file-system-and-misc-commands">
+<span id="basic-commands"></span><h3>Basic, Directory, File, System, and Misc Commands<a class="headerlink" href="#basic-directory-file-system-and-misc-commands" title="Link to this heading"></a></h3>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">ls</span></code> → list files</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">cd</span></code> → change directory</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">pwd</span></code> → print working directory</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">cp</span></code> → copy files</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">mv</span></code> → move/rename files</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">rm</span></code> → remove files</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">df</span> <span class="pre">-h</span></code> → disk usage</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">top</span></code> → process monitoring</p></li>
+</ul>
+<hr class="docutils" />
+</section>
+<section id="permissions-redirection-piping-command-chaining">
+<span id="permissions-commands"></span><h3>Permissions, Redirection, Piping, Command Chaining<a class="headerlink" href="#permissions-redirection-piping-command-chaining" title="Link to this heading"></a></h3>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">chmod</span></code> → change file permissions</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">chown</span></code> → change file owner</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">&gt;</span></code> and <code class="docutils literal notranslate"><span class="pre">&gt;&gt;</span></code> → redirect output to file</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">|</span></code> → pipe output between commands</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">;</span></code> → run multiple commands sequentially</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">&amp;&amp;</span></code> → run next only if previous succeeds</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">||</span></code> → run next only if previous fails</p></li>
+</ul>
+<hr class="docutils" />
+</section>
+<section id="hands-on-create-delete-manage-files-and-directories">
+<span id="file-dir-management"></span><h3>Hands-On: Create/Delete/Manage Files and Directories<a class="headerlink" href="#hands-on-create-delete-manage-files-and-directories" title="Link to this heading"></a></h3>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>mkdir<span class="w"> </span>testdir
+<span class="nb">cd</span><span class="w"> </span>testdir
+touch<span class="w"> </span>file1.txt<span class="w"> </span>file2.txt
+ls
+rm<span class="w"> </span>file2.txt
+<span class="nb">cd</span><span class="w"> </span>..
+rmdir<span class="w"> </span>testdir
+</pre></div>
+</div>
+<hr class="docutils" />
+</section>
+<section id="hands-on-change-permissions-with-chmod-chown">
+<span id="change-permissions"></span><h3>Hands-On: Change Permissions with chmod/chown<a class="headerlink" href="#hands-on-change-permissions-with-chmod-chown" title="Link to this heading"></a></h3>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>touch<span class="w"> </span>myfile.txt
+chmod<span class="w"> </span><span class="m">755</span><span class="w"> </span>myfile.txt
+ls<span class="w"> </span>-l<span class="w"> </span>myfile.txt
+sudo<span class="w"> </span>chown<span class="w"> </span><span class="nv">$USER</span>:<span class="nv">$USER</span><span class="w"> </span>myfile.txt
+</pre></div>
+</div>
+<hr class="docutils" />
+</section>
+<section id="hands-on-use-grep-find-wc-cut-awk-sed">
+<span id="text-tools"></span><h3>Hands-On: Use grep, find, wc, cut, awk, sed<a class="headerlink" href="#hands-on-use-grep-find-wc-cut-awk-sed" title="Link to this heading"></a></h3>
+<p>Examples:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>grep<span class="w"> </span><span class="s2">&quot;root&quot;</span><span class="w"> </span>/etc/passwd
+find<span class="w"> </span>/<span class="w"> </span>-name<span class="w"> </span><span class="s2">&quot;*.conf&quot;</span>
+wc<span class="w"> </span>-l<span class="w"> </span>/etc/passwd
+cut<span class="w"> </span>-d:<span class="w"> </span>-f1<span class="w"> </span>/etc/passwd
+awk<span class="w"> </span>-F:<span class="w"> </span><span class="s1">&#39;{print $1, $3}&#39;</span><span class="w"> </span>/etc/passwd
+sed<span class="w"> </span><span class="s1">&#39;s/bash/sh/g&#39;</span><span class="w"> </span>/etc/passwd
+</pre></div>
+</div>
+</section>
+</section>
+<section id="shell-scripting-10-hrs">
+<h2>1.3 Shell Scripting – 10 hrs<a class="headerlink" href="#shell-scripting-10-hrs" title="Link to this heading"></a></h2>
+<p><strong>Topics (click to expand):</strong></p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#variables-operators"><span class="std std-ref">Variables, Operators, Arguments</span></a></p></li>
+<li><p><a class="reference internal" href="#conditionals-loops-functions"><span class="std std-ref">Conditionals, Loops, Functions</span></a></p></li>
+<li><p><span class="xref std std-ref">debugging-scripts</span></p></li>
+</ul>
+<p><strong>Hands-On (click to expand):</strong></p>
+<ul class="simple">
+<li><p><span class="xref std std-ref">cpu-temp-script</span></p></li>
+<li><p><span class="xref std std-ref">menu-tool-launcher</span></p></li>
+<li><p><span class="xref std std-ref">backup-script</span></p></li>
+</ul>
+<hr class="docutils" />
+<section id="variables-operators-arguments">
+<span id="variables-operators"></span><h3>Variables, Operators, Arguments<a class="headerlink" href="#variables-operators-arguments" title="Link to this heading"></a></h3>
+<ul class="simple">
+<li><p>Declaring variables: <code class="docutils literal notranslate"><span class="pre">x=10</span></code></p></li>
+<li><p>Accessing: <code class="docutils literal notranslate"><span class="pre">echo</span> <span class="pre">$x</span></code></p></li>
+<li><p>Script arguments: <code class="docutils literal notranslate"><span class="pre">$1,</span> <span class="pre">$2,</span> <span class="pre">$&#64;</span></code></p></li>
+<li><p>Arithmetic: <code class="docutils literal notranslate"><span class="pre">$((a+b))</span></code></p></li>
+</ul>
+<hr class="docutils" />
+</section>
+<section id="conditionals-loops-functions">
+<span id="id5"></span><h3>Conditionals, Loops, Functions<a class="headerlink" href="#conditionals-loops-functions" title="Link to this heading"></a></h3>
+<ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">if</span> <span class="pre">[</span> <span class="pre">condition</span> <span class="pre">];</span> <span class="pre">then</span> <span class="pre">...</span> <span class="pre">fi</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">for</span> <span class="pre">i</span> <span class="pre">in</span> <span class="pre">1</span> <span class="pre">2</span> <span class="pre">3;</span> <span class="pre">do</span> <span class="pre">...</span> <span class="pre">done</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">while</span> <span class="pre">[</span> <span class="pre">condition</span> <span class="pre">];</span> <span class="pre">do</span> <span class="pre">...</span> <span class="pre">done</span></code></p></li>
+<li><p>Functions:
+<a href="#id6"><span class="problematic" id="id7">``</span></a><a href="#id8"><span class="problematic" id="id9">`</span></a>bash
+myfunc() {</p>
+<blockquote>
+<div><p>echo “Hello $1”</p>
+</div></blockquote>
+<p>}</p>
+</li>
+</ul>
+</section>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="index.html" class="btn btn-neutral float-left" title="Linux Internals &amp; RuggedBoard Embedded Linux Applications" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="phase2_c_and_system_programming.html" class="btn btn-neutral float-right" title="Phase 2 – C Programming &amp; System Programming in Linux (40 Hours)" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright .</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>
